@@ -38,4 +38,4 @@ Python, SQL (DuckDB), pandas, matplotlib/seaborn, Looker Studio
 
 ## Struktur Repo
 - `notebooks/` : notebook analisis
-- Dataset tidak disertakan, unduh dari [link Kaggle]
+- Dataset dari https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
