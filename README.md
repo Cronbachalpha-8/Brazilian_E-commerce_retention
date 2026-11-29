@@ -20,7 +20,7 @@ memahami segmen pelanggan dan tingkat retention.
 - Analisis RFM dan cohort retention bulanan dengan SQL (DuckDB) dan Python
 
 ## Temuan Utama
-- [Contoh: Hanya X% pelanggan yang order lebih dari sekali]
+- Mayoritas order 'delivered', unique_customers lebih sedikit dari customer_id di rentang 2016-2018
 - [Temuan 2 dari analisis RFM]
 - [Temuan 3 dari cohort retention]
 
