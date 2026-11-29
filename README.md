@@ -18,8 +18,10 @@ memahami segmen pelanggan dan tingkat retention.
 - Filter order berstatus `delivered`
 - Identitas pelanggan memakai `customer_unique_id`
 - Analisis RFM dan cohort retention bulanan dengan SQL (DuckDB) dan Python
+- Aturan cleaning: hanya berstatus 'delivered', harus punya pembayaran, nilai pembayaran lebih dari nol
 
 ## Temuan Utama
+- Hanya 3% pelanggan yang order lebih dari sekali
 - Mayoritas order 'delivered', unique_customers lebih sedikit dari customer_id di rentang 2016-2018
 - [Temuan 2 dari analisis RFM]
 - [Temuan 3 dari cohort retention]
