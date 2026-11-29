@@ -1,4 +1,4 @@
-# Customer Segmentation & Retention Analysis (Olist E-Commerce)
+# Customer Segmentation & Retention Analysis (Brazilian E-Commerce)
 
 ## Latar Belakang
 Analisis perilaku pelanggan e-commerce Olist (2016-2018) untuk
